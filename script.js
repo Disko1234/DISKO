@@ -1,7 +1,7 @@
 const PRODUCTS = [
   {
     id: "disko-01",
-    name: "DISKO CLASSIC",
+    name: "I Love Me",
     price: 249,
     img: "assets/2.webp",
     tag: "ICON",
