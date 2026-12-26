@@ -2,7 +2,7 @@ const PRODUCTS = [
   {
     id: "disko-01",
     name: "DISKO CLASSIC",
-    price: 68,
+    price: 249,
     img: "assets/2.webp",
     tag: "ICON",
     desc: "The house script hood. Clean front, raw inside seams, 480 gsm brushed fleece.",
@@ -10,7 +10,7 @@ const PRODUCTS = [
   {
     id: "phantom",
     name: "PHANTOM",
-    price: 72,
+    price: 249,
     img: "assets/3.webp",
     tag: "LIMITED",
     desc: "Glitch-ghost back print on pure black. Run of 150 — when it's gone, it's gone.",
@@ -18,7 +18,7 @@ const PRODUCTS = [
   {
     id: "noreasons",
     name: "NO REASONS",
-    price: 72,
+    price: 249,
     img: "assets/4.webp",
     tag: "NEW",
     desc: "Scatter-type print with violet fog. The letters fall apart as the print fades.",
@@ -26,7 +26,7 @@ const PRODUCTS = [
   {
     id: "mist",
     name: "MIST",
-    price: 72,
+    price: 249,
     img: "assets/5.webp",
     tag: "NEW",
     desc: "Smoke-wash violet print. Softest hand-feel in the drop, same heavy cut.",
