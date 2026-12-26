@@ -1,8 +1,8 @@
 const PRODUCTS = [
   {
     id: "disko-01",
-    name: "I LOVE ME",
-    price: 249 DH,
+    name: "I Love Me",
+    price: 249,
     img: "assets/2.webp",
     tag: "ICON",
     desc: "The house script hood. Clean front, raw inside seams, 480 gsm brushed fleece.",
@@ -10,7 +10,7 @@ const PRODUCTS = [
   {
     id: "phantom",
     name: "PHANTOM",
-    price: 249 DH,
+    price: 249,
     img: "assets/3.webp",
     tag: "LIMITED",
     desc: "Glitch-ghost back print on pure black. Run of 150 — when it's gone, it's gone.",
@@ -18,7 +18,7 @@ const PRODUCTS = [
   {
     id: "noreasons",
     name: "NO REASONS",
-    price: 249 DH,
+    price: 249,
     img: "assets/4.webp",
     tag: "NEW",
     desc: "Scatter-type print with violet fog. The letters fall apart as the print fades.",
@@ -26,7 +26,7 @@ const PRODUCTS = [
   {
     id: "mist",
     name: "MIST",
-    price: 249 DH,
+    price: 249,
     img: "assets/5.webp",
     tag: "NEW",
     desc: "Smoke-wash violet print. Softest hand-feel in the drop, same heavy cut.",
@@ -55,7 +55,7 @@ function productCard(p) {
     <div class="product__body">
       <div class="product__top">
         <h3 class="product__name">${p.name}</h3>
-        <span class="product__price">${p.price} DH</span>
+        <span class="product__price">$${p.price}</span>
       </div>
       <p class="product__desc">${p.desc}</p>
       <div class="sizes" role="group" aria-label="Size">
@@ -100,7 +100,7 @@ function renderCart() {
             <button data-inc="+" aria-label="Increase">+</button>
           </div>
         </div>
-        <div class="cart__item-price">${e.price * e.qty} DH</div>
+        <div class="cart__item-price">$${e.price * e.qty}</div>
       </div>`
       )
       .join("");
@@ -108,7 +108,7 @@ function renderCart() {
   const count = entries.reduce((n, e) => n + e.qty, 0);
   const total = entries.reduce((n, e) => n + e.price * e.qty, 0);
   countEl.textContent = count;
-  totalEl.textContent = `${total} DH`;
+  totalEl.textContent = `$${total}`;
 }
 
 let toastTimer;
