@@ -1,7 +1,7 @@
 const PRODUCTS = [
   {
     id: "disko-01",
-    name: "I Love Me",
+    name: "I LOVE ME",
     price: 249,
     img: "assets/2.webp",
     tag: "ICON",
@@ -55,7 +55,7 @@ function productCard(p) {
     <div class="product__body">
       <div class="product__top">
         <h3 class="product__name">${p.name}</h3>
-        <span class="product__price">$${p.price}</span>
+        <span class="product__price">${p.price} DH</span>
       </div>
       <p class="product__desc">${p.desc}</p>
       <div class="sizes" role="group" aria-label="Size">
@@ -100,7 +100,7 @@ function renderCart() {
             <button data-inc="+" aria-label="Increase">+</button>
           </div>
         </div>
-        <div class="cart__item-price">$${e.price * e.qty}</div>
+        <div class="cart__item-price">${e.price * e.qty} DH</div>
       </div>`
       )
       .join("");
@@ -108,7 +108,7 @@ function renderCart() {
   const count = entries.reduce((n, e) => n + e.qty, 0);
   const total = entries.reduce((n, e) => n + e.price * e.qty, 0);
   countEl.textContent = count;
-  totalEl.textContent = `$${total}`;
+  totalEl.textContent = `${total} DH`;
 }
 
 let toastTimer;
