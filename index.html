@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DISKO — Heavy Hoodies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,800;0,900;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>DISKO — HEAVY 480 GSM HOODIES &mdash; NEW DROP LIVE NOW &mdash; FREE SHIPPING OVER 249 DH &mdash; </span>
+    <span>DISKO — HEAVY 480 GSM HOODIES &mdash; NEW DROP LIVE NOW &mdash; FREE SHIPPING OVER 249 DH &mdash; </span>
+  </div>
+</div>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="nav__logo" href="#top" aria-label="DISKO home">DISKO</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#drops">Drops</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__cart" id="cartOpen" aria-label="Open cart">
+        BAG <span class="nav__count" id="cartCount">0</span>
+      </button>
+      <button class="nav__account" id="accountOpen" aria-label="Account">
+        <span id="accountLabel">SIGN IN</span>
+      </button>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__copy">
+    <p class="hero__eyebrow">EST. 2026 — STREETWEAR</p>
+    <h1>HEAVYWEIGHT<br><em>HOODIES</em></h1>
+    <p class="hero__sub">480&nbsp;gsm brushed fleece. Oversized cut. One color story: black, white ink, no noise. The new DISKO drop is live.</p>
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="#shop">SHOP THE DROP</a>
+      <a class="btn btn--ghost" href="#drops">SEE ALL DROPS</a>
+    </div>
+  </div>
+  <div class="hero__media">
+    <img src="assets/1.webp" alt="Model wearing the black DISKO hoodie" />
+    <div class="hero__badge">
+      <span>NEW DROP</span>
+      480 GSM<br>OVERSIZED
+    </div>
+  </div>
+</section>
+
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>HEAVY FLEECE</span><i>✦</i><span>OVERSIZED</span><i>✦</i><span>SCREEN-PRINTED</span><i>✦</i><span>BLACK ONLY</span><i>✦</i><span>HEAVY FLEECE</span><i>✦</i><span>OVERSIZED</span><i>✦</i><span>SCREEN-PRINTED</span><i>✦</i><span>BLACK ONLY</span><i>✦</i>
+  </div>
+</section>
+
+<section class="section" id="shop">
+  <div class="section__head">
+    <h2>THE SHOP</h2>
+    <p>Every piece is pre-shrunk, garment-dyed black and printed by hand.</p>
+  </div>
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<section class="section section--darker" id="drops">
+  <div class="section__head">
+    <h2>DROP 01 — <em>MONOCHROME</em></h2>
+    <p>Three back-prints, one rule: keep it black.</p>
+  </div>
+  <div class="drops">
+    <article class="drop">
+      <img src="assets/3.webp" alt="DISKO PHANTOM hoodie, back ghost print">
+      <div class="drop__meta">
+        <span class="drop__no">01</span>
+        <h3>PHANTOM</h3>
+        <p>Glitch-ghost back print. Limited run of 150.</p>
+        <button class="btn btn--ghost" data-add="phantom">ADD — 249 DH</button>
+      </div>
+    </article>
+    <article class="drop">
+      <img src="assets/4.webp" alt="DISKO NO REASONS hoodie, purple spray print">
+      <div class="drop__meta">
+        <span class="drop__no">02</span>
+        <h3>NO REASONS</h3>
+        <p>Scatter-type spray print with violet fog.</p>
+        <button class="btn btn--ghost" data-add="noreasons">ADD — 249 DH</button>
+      </div>
+    </article>
+    <article class="drop">
+      <img src="assets/5.webp" alt="DISKO MIST hoodie, purple smoke print">
+      <div class="drop__meta">
+        <span class="drop__no">03</span>
+        <h3>MIST</h3>
+        <p>Smoke-wash violet print, soft hand-feel fleece.</p>
+        <button class="btn btn--ghost" data-add="mist">ADD — 249 DH</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about">
+    <div class="about__img">
+      <img src="assets/6.webp" alt="Front of the DISKO hoodie with cursive script on the hood">
+    </div>
+    <div class="about__copy">
+      <p class="about__eyebrow">THE HOUSE</p>
+      <h2>MADE TO WEAR<br>FOR YEARS</h2>
+      <p>DISKO cuts heavy hoodies one drop at a time. No seasons, no filler — just 480&nbsp;gsm fleece, ribbed cuffs that hold their shape and ink that survives the wash. The script on the hood is stitched into every piece: the mark of the house.</p>
+      <ul class="about__list">
+        <li>480 GSM brushed-loop fleece</li>
+        <li>Oversized boxy fit, dropped shoulders</li>
+        <li>Hand screen-printed backs</li>
+        <li>Pre-shrunk, garment-dyed black</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter" id="contact">
+  <h2>JOIN THE <em>LIST</em></h2>
+  <p>Drops sell out fast. Get the link before the public does.</p>
+  <form class="newsletter__form" id="newsForm">
+    <input type="email" required placeholder="your@email.com" aria-label="Email address">
+    <button class="btn btn--solid" type="submit">NOTIFY ME</button>
+  </form>
+  <p class="newsletter__note" id="newsNote"></p>
+</section>
+
+<footer class="footer">
+  <a class="footer__logo" href="#top">DISKO</a>
+  <div class="footer__cols">
+    <div>
+      <h4>Shop</h4>
+      <a href="#shop">All hoodies</a>
+      <a href="#drops">Drop 01</a>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <a href="#">Sizing</a>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+    </div>
+  </div>
+  <p class="footer__legal">© 2026 DISKO Heavy hoodies, light questions.</p>
+</footer>
+
+<div class="modal" id="accountModal" aria-hidden="true">
+  <div class="modal__panel">
+    <button class="modal__close" id="accountClose" aria-label="Close account panel">×</button>
+
+    <form class="ac-view" id="view-signup">
+      <p class="ac-eyebrow">DISKO MEMBERS</p>
+      <h3>CREATE<br>ACCOUNT</h3>
+      <input type="text" id="suName" placeholder="NAME" autocomplete="name">
+      <input type="email" id="suEmail" placeholder="EMAIL" required autocomplete="email">
+      <input type="password" id="suPass" placeholder="PASSWORD" required minlength="4">
+      <button class="btn btn--solid btn--full" type="submit">JOIN THE HOUSE</button>
+      <p class="ac-switch">Already a member? <a href="#" data-switch="signin">Sign in</a></p>
+    </form>
+
+    <form class="ac-view" id="view-signin">
+      <p class="ac-eyebrow">WELCOME BACK</p>
+      <h3>SIGN<br>IN</h3>
+      <input type="email" id="siEmail" placeholder="EMAIL" required autocomplete="email">
+      <input type="password" id="siPass" placeholder="PASSWORD" required>
+      <button class="btn btn--solid btn--full" type="submit">SIGN IN</button>
+      <p class="ac-switch">New here? <a href="#" data-switch="signup">Create an account</a></p>
+    </form>
+
+    <div class="ac-view is-hidden" id="view-profile">
+      <p class="ac-eyebrow">DISKO MEMBER</p>
+      <h3 id="profileName">MEMBER</h3>
+      <p class="ac-email" id="profileEmail">—</p>
+      <ul class="ac-orders">
+        <li><span>ORDERS</span><strong>0</strong></li>
+        <li><span>WISHLIST</span><strong>0</strong></li>
+        <li><span>POINTS</span><strong>150</strong></li>
+      </ul>
+      <button class="btn btn--ghost btn--full" id="logout">LOG OUT</button>
+    </div>
+  </div>
+</div>
+<div class="modal" id="checkoutModal" aria-hidden="true">
+  <div class="modal__panel">
+    <button class="modal__close" id="checkoutClose" aria-label="Close checkout">×</button>
+
+    <form class="ac-view" id="coForm">
+      <p class="ac-eyebrow">CHECKOUT</p>
+      <h3>YOUR<br>ORDER</h3>
+      <div class="co-summary" id="coSummary"></div>
+      <input type="text" id="coName" placeholder="FULL NAME" required autocomplete="name">
+      <input type="tel" id="coPhone" placeholder="PHONE — 06 XX XX XX XX" required autocomplete="tel">
+      <input type="text" id="coCity" placeholder="CITY / VILLE" required>
+      <input type="text" id="coAddress" placeholder="FULL ADDRESS / ADRESSE" required>
+      <label class="co-pay"><input type="radio" name="coPay" value="Paiement à la livraison (cash)" checked> PAIEMENT À LA LIVRAISON</label>
+      <textarea id="coNotes" rows="2" placeholder="NOTES (OPTIONNEL)"></textarea>
+      <button class="btn btn--solid btn--full" type="submit">CONFIRM ORDER</button>
+      <p class="co-note">L'confirmation kat-twasel l'boutika b'WhatsApp wala Email — sifet "ENVOYER".</p>
+    </form>
+
+    <div class="ac-view is-hidden" id="coDone">
+      <p class="ac-eyebrow">ORDER PLACED</p>
+      <h3 id="coOrderId">ORDER D-0000</h3>
+      <p class="co-done-text">Sifet l'confirmation l'boutika DISKO:</p>
+      <a class="btn btn--solid btn--full" id="waLink" target="_blank" rel="noopener">ENVOYER SUR WHATSAPP</a>
+      <a class="btn btn--ghost btn--full" id="mailLink">ENVOYER PAR EMAIL</a>
+      <button type="button" class="ac-switch" id="coDoneClose">CONTINUE SHOPPING</button>
+    </div>
+  </div>
+</div>
+<aside class="cart" id="cart" aria-label="Shopping bag">
+  <div class="cart__head">
+    <h3>YOUR BAG</h3>
+    <button class="cart__close" id="cartClose" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart__items" id="cartItems">
+    <p class="cart__empty">Your bag is empty.</p>
+  </div>
+  <div class="cart__foot">
+    <div class="cart__total"><span>TOTAL</span><strong id="cartTotal">0 DH</strong></div>
+    <button class="btn btn--solid btn--full" id="checkout">CHECKOUT</button>
+    <p class="cart__fine">Livraison gratuite dès 249 DH · Retours 14 jours</p>
+  </div>
+</aside>
+<div class="cart__backdrop" id="backdrop"></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
